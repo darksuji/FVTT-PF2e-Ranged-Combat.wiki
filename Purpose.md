@@ -1,0 +1,1 @@
+The reason for this fork is to provide a workspace for trying to extend FPRC to work in Starfinder 2e.
